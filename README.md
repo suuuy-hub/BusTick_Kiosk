@@ -54,13 +54,13 @@
 
 <br/>
 
-## 🎬 시연 영상
+[## 🎬 시연 영상
 
 <p align="center">
   <a href="demo/busticketkiosk_demo.mp4">
     ▶️ 시연 영상 보기 (클릭하여 다운로드)
   </a>
-</p>
+</p>](https://youtube.com/shorts/6DSDD8Wf0_k?feature=share)
 
 <br/>
 
